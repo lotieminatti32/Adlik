@@ -71,4 +71,4 @@ class EnflameModelFileTestCase(TestCase):
     def test_get_platform(self):
         import TopsInference   # pylint: disable=import-outside-toplevel,import-error
 
-        self.assertEqual(EnflameModel.get_platform(), ('TopsInference', TopsInference.__version__))
+        self.assertEqual(EnflameModel.get_platform(), ('topsinference', TopsInference.__version__))
